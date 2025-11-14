@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محمد قطب غازي - Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset & Base */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Cairo', sans-serif; background: #f0f2f5; color: #333; scroll-behavior: smooth; }
+
+        /* Header */
+        header { background: linear-gradient(135deg, #1a73e8, #4facfe); color: #fff; text-align: center; padding: 80px 20px; }
+        header h1 { font-size: 3em; margin-bottom: 10px; }
+        header p { font-size: 1.2em; max-width: 600px; margin: auto; }
+
+        /* Sections */
+        section { padding: 60px 20px; max-width: 1100px; margin: auto; }
+        h2 { text-align: center; margin-bottom: 40px; color: #1a73e8; font-size: 2em; }
+
+        /* About */
+        .about img { width: 180px; border-radius: 50%; display: block; margin: 20px auto; border: 5px solid #1a73e8; }
+        .about p { max-width: 900px; margin: 15px auto; line-height: 1.8; font-size: 1.1em; }
+
+        /* Cards */
+        .services, .stats, .contact { display: flex; flex-wrap: wrap; justify-content: center; gap: 25px; }
+        .card { background: #fff; padding: 25px; border-radius: 12px; flex: 1 1 250px; box-shadow: 0 8px 20px rgba(0,0,0,0.1); transition: transform 0.3s, box-shadow 0.3s; text-align: center; }
+        .card:hover { transform: translateY(-8px); box-shadow: 0 12px 25px rgba(0,0,0,0.15); }
+        .card h3 { color: #1a73e8; margin-bottom: 12px; font-size: 1.3em; }
+        .card p { font-size: 1em; margin-bottom: 8px; }
+
+        /* Footer */
+        footer { background: #1a73e8; color: #fff; text-align: center; padding: 25px; font-size: 0.9em; }
+
+        /* Links */
+        a { color: #1a73e8; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        /* Responsive */
+        @media(max-width:768px) {
+            header h1 { font-size: 2.2em; }
+            .services, .stats, .contact { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>محمد قطب غازي</h1>
+    <p>استخراج البيانات وأتمتة العمليات المتكررة باحترافية باستخدام Python و أدوات احترافية مثل Requests, Selenium, BeautifulSoup.</p>
+</header>
+
+<section class="about">
+    <h2>نبذة عني</h2>
+    <img src="https://avatars.hsoubcdn.com/8e9b29b26614be7dc1ab7d1226fe7f93?s=256" alt="صورة شخصية">
+    <p>
+        السلام عليكم ورحمة الله وبركاته، إذا كنت تبحث عن طريقة لاستخراج البيانات من مواقع الإنترنت المختلفة أو أتمتة العمليات المتكررة على صفحات الويب، فأنا هنا لتقديم الحلول المثالية التي تلبي احتياجاتك.
+    </p>
+    <p>
+        أمتلك خبرة متعمقة في استخراج البيانات (Web Crawling, Data Extraction, Web Scraping) من مختلف المواقع، بما في ذلك المواقع الديناميكية التي تتطلب تفاعلًا خاصًا. كما يمكنني تصميم حلول أتمتة (Automation) مخصصة تساعدك على توفير الوقت والجهد من خلال تنفيذ المهام الروتينية أو تحديث البيانات بشكل دوري تلقائيًا.
+    </p>
+    <p>
+        أعتمد على لغة Python في بناء حلول مرنة ودقيقة باستخدام أدوات احترافية، مثل Requests, Selenium, BeautifulSoup. أضمن تسليم البيانات المستخرجة بالصيغ التي تناسب احتياجاتك، مثل CSV, Excel, TXT.
+    </p>
+</section>
+
+<section class="services">
+    <h2>خدماتي</h2>
+    <div class="card">
+        <h3>إضافة منتجات على منصه سلة</h3>
+        <p>أعمال / إدخال بيانات منتجات (76)</p>
+        <p>تبدأ من 5.00$</p>
+    </div>
+    <div class="card">
+        <h3>سحب البيانات من صفحات الويب</h3>
+        <p>بيانات / استخراج بيانات (13)</p>
+        <p>تبدأ من 5.00$</p>
+    </div>
+    <div class="card">
+        <h3>تحسين سيو للمنتجات</h3>
+        <p>تسويق رقمي / سيو متاجر إلكترونية (2)</p>
+        <p>تبدأ من 5.00$</p>
+    </div>
+    <div class="card">
+        <h3>إضافة منتجات إلى ووردبرس</h3>
+        <p>أعمال / إدخال بيانات منتجات (2)</p>
+        <p>تبدأ من 5.00$</p>
+    </div>
+</section>
+
+<section class="stats">
+    <h2>إحصائيات</h2>
+    <div class="card">
+        <h3>التقييمات</h3>
+        <p>100</p>
+    </div>
+    <div class="card">
+        <h3>نجاح التواصلات</h3>
+        <p>25.05%</p>
+    </div>
+    <div class="card">
+        <h3>إكمال الطلبات</h3>
+        <p>100%</p>
+    </div>
+    <div class="card">
+        <h3>عدد العملاء</h3>
+        <p>114</p>
+    </div>
+</section>
+
+<section class="contact">
+    <h2>تواصل معي</h2>
+    <div class="card">
+        <h3>البريد الإلكتروني</h3>
+        <p><a href="mailto:mohammed.qotob.ghazi@gmail.com">mohammed.qotob.ghazi@gmail.com</a></p>
+    </div>
+    <div class="card">
+        <h3>رقم الجوال</h3>
+        <p>+201098010765</p>
+    </div>
+    <div class="card">
+        <h3>توثيقات</h3>
+        <p>البريد الإلكتروني، رقم الجوال، الهوية الشخصية</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 محمد قطب غازي</p>
+</footer>
+
+</body>
+</html>
